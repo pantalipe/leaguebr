@@ -34,6 +34,10 @@
       {
         "date": "2026-11-23",
         "stage": 1229
+      },
+      {
+        "date": "2026-12-04",
+        "stage": 1240
       }
     ],
     "promotionHistory": [
@@ -86,6 +90,10 @@
       {
         "date": "2026-11-23",
         "stage": 1190
+      },
+      {
+        "date": "2026-12-04",
+        "stage": 1208
       }
     ],
     "promotionHistory": [
@@ -103,7 +111,7 @@
     "id": "lucaopower",
     "nickname": "Lucaopower",
     "role": "Mestre",
-    "promotion": "infinaut",
+    "promotion": "cyclos",
     "portrait": {
       "image": "assets/membros-2.jpg",
       "x": 81,
@@ -134,12 +142,20 @@
       {
         "date": "2026-11-23",
         "stage": 1099
+      },
+      {
+        "date": "2026-12-04",
+        "stage": 1139
       }
     ],
     "promotionHistory": [
       {
         "date": "2026-10-19",
         "promotion": "infinaut"
+      },
+      {
+        "date": "2026-12-04",
+        "promotion": "cyclos"
       }
     ]
   },
@@ -178,6 +194,10 @@
       {
         "date": "2026-11-23",
         "stage": 1081
+      },
+      {
+        "date": "2026-12-04",
+        "stage": 1094
       }
     ],
     "promotionHistory": [
@@ -195,7 +215,7 @@
     "id": "lovers",
     "nickname": "LoverS",
     "role": "Vice-Mestre",
-    "promotion": "infinaut",
+    "promotion": "cyclos",
     "portrait": {
       "image": "assets/membros-2.jpg",
       "x": 81,
@@ -226,6 +246,10 @@
       {
         "date": "2026-11-23",
         "stage": 1119
+      },
+      {
+        "date": "2026-12-04",
+        "stage": 1154
       }
     ],
     "promotionHistory": [
@@ -236,6 +260,10 @@
       {
         "date": "2026-11-12",
         "promotion": "infinaut"
+      },
+      {
+        "date": "2026-12-04",
+        "promotion": "cyclos"
       }
     ]
   },
@@ -274,6 +302,10 @@
       {
         "date": "2026-11-23",
         "stage": 1060
+      },
+      {
+        "date": "2026-12-04",
+        "stage": 1073
       }
     ],
     "promotionHistory": [
@@ -322,6 +354,10 @@
       {
         "date": "2026-11-23",
         "stage": 1067
+      },
+      {
+        "date": "2026-12-04",
+        "stage": 1082
       }
     ],
     "promotionHistory": [
@@ -370,6 +406,10 @@
       {
         "date": "2026-11-23",
         "stage": 1061
+      },
+      {
+        "date": "2026-12-04",
+        "stage": 1092
       }
     ],
     "promotionHistory": [
@@ -422,6 +462,10 @@
       {
         "date": "2026-11-23",
         "stage": 1059
+      },
+      {
+        "date": "2026-12-04",
+        "stage": 1079
       }
     ],
     "promotionHistory": [
@@ -485,13 +529,15 @@
         "date": "2026-11-23",
         "promotion": "blue-abyss"
       }
-    ]
+    ],
+    "active": false,
+    "leftAt": "2026-12-04"
   },
   {
     "id": "sirpetter",
     "nickname": "SirPetter",
     "role": "Membro",
-    "promotion": "dark-nox",
+    "promotion": "blue-abyss",
     "portrait": {
       "image": "assets/membros-3.jpg",
       "x": 81,
@@ -522,12 +568,20 @@
       {
         "date": "2026-11-23",
         "stage": 939
+      },
+      {
+        "date": "2026-12-04",
+        "stage": 969
       }
     ],
     "promotionHistory": [
       {
         "date": "2026-10-19",
         "promotion": "dark-nox"
+      },
+      {
+        "date": "2026-12-04",
+        "promotion": "blue-abyss"
       }
     ]
   },
@@ -565,6 +619,10 @@
       },
       {
         "date": "2026-11-23",
+        "stage": 985
+      },
+      {
+        "date": "2026-12-04",
         "stage": 985
       }
     ],
@@ -614,6 +672,10 @@
       {
         "date": "2026-11-23",
         "stage": 902
+      },
+      {
+        "date": "2026-12-04",
+        "stage": 923
       }
     ],
     "promotionHistory": [
@@ -662,6 +724,10 @@
       {
         "date": "2026-11-23",
         "stage": 889
+      },
+      {
+        "date": "2026-12-04",
+        "stage": 904
       }
     ],
     "promotionHistory": [
@@ -714,6 +780,10 @@
       {
         "date": "2026-11-23",
         "stage": 906
+      },
+      {
+        "date": "2026-12-04",
+        "stage": 920
       }
     ],
     "promotionHistory": [
@@ -775,6 +845,10 @@
       {
         "date": "2026-11-23",
         "stage": 869
+      },
+      {
+        "date": "2026-12-04",
+        "stage": 901
       }
     ],
     "promotionHistory": [
@@ -869,6 +943,10 @@
       {
         "date": "2026-11-23",
         "stage": 816
+      },
+      {
+        "date": "2026-12-04",
+        "stage": 834
       }
     ],
     "promotionHistory": [
@@ -907,6 +985,10 @@
       },
       {
         "date": "2026-11-23",
+        "stage": 656
+      },
+      {
+        "date": "2026-12-04",
         "stage": 656
       }
     ],
@@ -957,6 +1039,10 @@
       {
         "date": "2026-11-23",
         "stage": 1001
+      },
+      {
+        "date": "2026-12-04",
+        "stage": 1021
       }
     ],
     "promotionHistory": [
@@ -1023,6 +1109,10 @@
       {
         "date": "2026-11-23",
         "stage": 1059
+      },
+      {
+        "date": "2026-12-04",
+        "stage": 1063
       }
     ],
     "promotion": "infinaut",
@@ -1030,6 +1120,26 @@
       {
         "date": "2026-11-23",
         "promotion": "infinaut"
+      }
+    ]
+  },
+  {
+    "id": "ximenes",
+    "nickname": "Ximenes",
+    "role": "Membro",
+    "active": true,
+    "joinedAt": "2026-12-04",
+    "history": [
+      {
+        "date": "2026-12-04",
+        "stage": 1333
+      }
+    ],
+    "promotion": "gigarock",
+    "promotionHistory": [
+      {
+        "date": "2026-12-04",
+        "promotion": "gigarock"
       }
     ]
   }
