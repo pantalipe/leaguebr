@@ -38,6 +38,10 @@
       {
         "date": "2026-12-04",
         "stage": 1240
+      },
+      {
+        "date": "2026-12-10",
+        "stage": 1240
       }
     ],
     "promotionHistory": [
@@ -59,7 +63,7 @@
     "id": "redkio",
     "nickname": "Redkio",
     "role": "Vice-Mestre",
-    "promotion": "cyclos",
+    "promotion": "ancient-canine",
     "portrait": {
       "image": "assets/membros-2.jpg",
       "x": 81,
@@ -94,6 +98,10 @@
       {
         "date": "2026-12-04",
         "stage": 1208
+      },
+      {
+        "date": "2026-12-10",
+        "stage": 1223
       }
     ],
     "promotionHistory": [
@@ -104,6 +112,10 @@
       {
         "date": "2026-10-28",
         "promotion": "cyclos"
+      },
+      {
+        "date": "2026-12-10",
+        "promotion": "ancient-canine"
       }
     ]
   },
@@ -146,6 +158,10 @@
       {
         "date": "2026-12-04",
         "stage": 1139
+      },
+      {
+        "date": "2026-12-10",
+        "stage": 1149
       }
     ],
     "promotionHistory": [
@@ -198,6 +214,10 @@
       {
         "date": "2026-12-04",
         "stage": 1094
+      },
+      {
+        "date": "2026-12-10",
+        "stage": 1129
       }
     ],
     "promotionHistory": [
@@ -250,6 +270,10 @@
       {
         "date": "2026-12-04",
         "stage": 1154
+      },
+      {
+        "date": "2026-12-10",
+        "stage": 1169
       }
     ],
     "promotionHistory": [
@@ -306,6 +330,10 @@
       {
         "date": "2026-12-04",
         "stage": 1073
+      },
+      {
+        "date": "2026-12-10",
+        "stage": 1079
       }
     ],
     "promotionHistory": [
@@ -358,6 +386,10 @@
       {
         "date": "2026-12-04",
         "stage": 1082
+      },
+      {
+        "date": "2026-12-10",
+        "stage": 1093
       }
     ],
     "promotionHistory": [
@@ -409,6 +441,10 @@
       },
       {
         "date": "2026-12-04",
+        "stage": 1092
+      },
+      {
+        "date": "2026-12-10",
         "stage": 1092
       }
     ],
@@ -466,6 +502,10 @@
       {
         "date": "2026-12-04",
         "stage": 1079
+      },
+      {
+        "date": "2026-12-10",
+        "stage": 1100
       }
     ],
     "promotionHistory": [
@@ -572,6 +612,10 @@
       {
         "date": "2026-12-04",
         "stage": 969
+      },
+      {
+        "date": "2026-12-10",
+        "stage": 969
       }
     ],
     "promotionHistory": [
@@ -623,6 +667,10 @@
       },
       {
         "date": "2026-12-04",
+        "stage": 985
+      },
+      {
+        "date": "2026-12-10",
         "stage": 985
       }
     ],
@@ -676,6 +724,10 @@
       {
         "date": "2026-12-04",
         "stage": 923
+      },
+      {
+        "date": "2026-12-10",
+        "stage": 926
       }
     ],
     "promotionHistory": [
@@ -728,6 +780,10 @@
       {
         "date": "2026-12-04",
         "stage": 904
+      },
+      {
+        "date": "2026-12-10",
+        "stage": 919
       }
     ],
     "promotionHistory": [
@@ -784,6 +840,10 @@
       {
         "date": "2026-12-04",
         "stage": 920
+      },
+      {
+        "date": "2026-12-10",
+        "stage": 949
       }
     ],
     "promotionHistory": [
@@ -849,6 +909,10 @@
       {
         "date": "2026-12-04",
         "stage": 901
+      },
+      {
+        "date": "2026-12-10",
+        "stage": 911
       }
     ],
     "promotionHistory": [
@@ -947,6 +1011,10 @@
       {
         "date": "2026-12-04",
         "stage": 834
+      },
+      {
+        "date": "2026-12-10",
+        "stage": 851
       }
     ],
     "promotionHistory": [
@@ -990,6 +1058,10 @@
       {
         "date": "2026-12-04",
         "stage": 656
+      },
+      {
+        "date": "2026-12-10",
+        "stage": 671
       }
     ],
     "active": true,
@@ -1043,6 +1115,10 @@
       {
         "date": "2026-12-04",
         "stage": 1021
+      },
+      {
+        "date": "2026-12-10",
+        "stage": 1028
       }
     ],
     "promotionHistory": [
@@ -1113,6 +1189,10 @@
       {
         "date": "2026-12-04",
         "stage": 1063
+      },
+      {
+        "date": "2026-12-10",
+        "stage": 1065
       }
     ],
     "promotion": "infinaut",
@@ -1133,6 +1213,10 @@
       {
         "date": "2026-12-04",
         "stage": 1333
+      },
+      {
+        "date": "2026-12-10",
+        "stage": 1339
       }
     ],
     "promotion": "gigarock",
