@@ -179,7 +179,7 @@
     "id": "matrella",
     "nickname": "Matrella",
     "role": "Vice-Mestre",
-    "promotion": "infinaut",
+    "promotion": "cyclos",
     "portrait": {
       "image": "assets/membros-2.jpg",
       "x": 81,
@@ -228,6 +228,10 @@
       {
         "date": "2026-10-28",
         "promotion": "infinaut"
+      },
+      {
+        "date": "2026-12-10",
+        "promotion": "cyclos"
       }
     ]
   },
@@ -1225,6 +1229,12 @@
         "date": "2026-12-04",
         "promotion": "gigarock"
       }
-    ]
+    ],
+    "portrait": {
+      "image": "assets/retrato-ximenes.png",
+      "x": 0,
+      "y": 0,
+      "size": 55
+    }
   }
 ]
